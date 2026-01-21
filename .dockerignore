@@ -1,0 +1,29 @@
+# Git
+.git
+.gitignore
+
+# Build artifacts
+bin/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Documentation (not needed in Docker)
+*.md
+docs/
+docs-ignore/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test files (optional - uncomment if you don't need tests in Docker)
+# *_test.go
+
+# Local configs
+.env
+.env.local
+*.local
